@@ -153,7 +153,7 @@ modules:
         # use if developing locally, and adjust/remove branch/tag/commit below accordingly
         # url: file:///path/to/Grayjay.Desktop 
         url: https://gitlab.futo.org/videostreaming/Grayjay.Desktop.git
-        commit: 5cd07f79a7c9f64cd5eca174bdae36b04d1064c9
+        commit: 84bd27924d92062f5de69103ebaee1f159009eef
         disable-lfs: true
         # x-checker-data:
         #   type: git
