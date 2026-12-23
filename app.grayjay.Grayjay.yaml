@@ -45,21 +45,21 @@ modules:
     sources:
       - type: git
         url: https://gitlab.futo.org/videostreaming/JustCef.git
-        commit: 2a7f4f919c56aa29023e9df7e55d14b3df0f2843
+        commit: ac54c31a649d78a99116591ed182173a5ceee1a1
         disable-submodules: true
         disable-lfs: true
       - type: patch
         path: patches/cef-nodownload-clangformat.patch
       - type: archive
-        url: https://static.grayjay.app/cef/cef_binary_154.0.32+g682c378+chromium-154.0.8037.58_linuxarm64_minimal.tar.bz2
-        sha256: 7007445ba9e5ce20dcb043e6e5234e161ad0dec6b40628acd1f24d62909a2e5e
-        dest: 'native/third_party/cef/cef_binary_154.0.32+g682c378+chromium-154.0.8037.58_linuxarm64_minimal'
+        url: https://static.grayjay.app/cef/cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_linuxarm64_minimal.tar.bz2
+        sha256: 0a1ab2ea107bc60ba144fcf308539df8151900bf0c81f3db04b4d9f963c3c684
+        dest: 'native/third_party/cef/cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_linuxarm64_minimal'
         only-arches:
           - aarch64
       - type: archive
-        url: https://static.grayjay.app/cef/cef_binary_154.0.32+g682c378+chromium-154.0.8037.58_linux64_minimal.tar.bz2
-        sha256: b195072781954e3dcaabefb175997143a9c852ccd4a845fb8315439308bf628d
-        dest: 'native/third_party/cef/cef_binary_154.0.32+g682c378+chromium-154.0.8037.58_linux64_minimal'
+        url: https://static.grayjay.app/cef/cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_linux64_minimal.tar.bz2
+        sha256: 9f6e0990bba6d62c6485387b0bcdc685cde2bae89aa06849d70447023905c2b2
+        dest: 'native/third_party/cef/cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_linux64_minimal'
         only-arches:
           - x86_64
       - type: patch
@@ -153,7 +153,7 @@ modules:
         # use if developing locally, and adjust/remove branch/tag/commit below accordingly
         # url: file:///path/to/Grayjay.Desktop 
         url: https://gitlab.futo.org/videostreaming/Grayjay.Desktop.git
-        commit: 84bd27924d92062f5de69103ebaee1f159009eef
+        commit: 2737a7b7719db4942e0adc52d1790a63fa818f34
         disable-lfs: true
         # x-checker-data:
         #   type: git
