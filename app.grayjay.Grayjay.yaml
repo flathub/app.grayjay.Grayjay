@@ -45,7 +45,7 @@ modules:
     sources:
       - type: git
         url: https://gitlab.futo.org/videostreaming/JustCef.git
-        commit: 2a7f4f919c56aa29023e9df7e55d14b3df0f2843
+        commit: ac54c31a649d78a99116591ed182173a5ceee1a1
         disable-submodules: true
         disable-lfs: true
       - type: patch
